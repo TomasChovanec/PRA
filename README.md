@@ -21,10 +21,11 @@ Pokud máte dotaz k materiálům či výuce, kontaktujte mě prosím na mailu [t
 
 
 ## Samostatný projekt
-- [Zadání samostatného projektu](/projekty/Samostatny_projekt_E3B_sk_1.md)
+- [Informace k samostatnému projektu](/projekty/Projekt.md)
+
 
 <!---
-- [Informace k samostatnému projektu](/projekty/Projekt.md)
+- [Zadání samostatného projektu](/projekty/Samostatny_projekt_E3B_sk_1.md)
 
 ## Projekty E3A, E3B
 - [Informace k samostatnému projektu pro E3A a E3B](/projekty/Projekt.md)
