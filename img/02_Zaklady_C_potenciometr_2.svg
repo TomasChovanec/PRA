@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 390" width="720" height="390" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16">
+<defs>
+  <marker id="sipka" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0L10 5L0 10z" fill="#1c1f26"/>
+  </marker>
+</defs>
+<rect width="720" height="390" fill="#ffffff"/>
+
+<!-- ===== Potenciometr (pohled na vývody) ===== -->
+<!-- odporová dráha -->
+<path d="M113.4 206.6 A80 80 0 1 1 226.6 206.6" fill="none" stroke="#1c1f26" stroke-width="26" stroke-linecap="butt"/>
+<path d="M113.4 206.6 A80 80 0 1 1 226.6 206.6" fill="none" stroke="#d9cfb8" stroke-width="21" stroke-linecap="butt"/>
+<!-- vývody 1 a 3 z konců dráhy -->
+<line x1="113.4" y1="206" x2="113.4" y2="283" stroke="#1c1f26" stroke-width="2.5"/>
+<line x1="226.6" y1="206" x2="226.6" y2="283" stroke="#1c1f26" stroke-width="2.5"/>
+<circle cx="113.4" cy="206.6" r="4" fill="#1c1f26"/>
+<circle cx="226.6" cy="206.6" r="4" fill="#1c1f26"/>
+<!-- jezdec -->
+<line x1="170" y1="150" x2="104" y2="112" stroke="#1c1f26" stroke-width="3"/>
+<rect x="88" y="98" width="22" height="12" rx="2" transform="rotate(30 99 104)" fill="#1c1f26"/>
+<circle cx="170" cy="150" r="10" fill="#ffffff" stroke="#1c1f26" stroke-width="2.5"/>
+<circle cx="170" cy="150" r="3.5" fill="#1c1f26"/>
+<!-- šipka otáčení -->
+<path d="M146.8 108.9 A47 47 0 0 0 126.4 167.6" fill="none" stroke="#1c1f26" stroke-width="2" marker-start="url(#sipka)" marker-end="url(#sipka)"/>
+<!-- vývod 2 (jezdec) -->
+<line x1="170" y1="160" x2="170" y2="283" stroke="#1c1f26" stroke-width="2.5"/>
+<!-- pájecí body -->
+<circle cx="113.4" cy="290" r="7" fill="#ffffff" stroke="#1c1f26" stroke-width="2.5"/>
+<circle cx="170" cy="290" r="7" fill="#ffffff" stroke="#1c1f26" stroke-width="2.5"/>
+<circle cx="226.6" cy="290" r="7" fill="#ffffff" stroke="#1c1f26" stroke-width="2.5"/>
+<text x="96" y="277" text-anchor="end" font-weight="700" fill="#1c1f26">1</text>
+<text x="153" y="277" text-anchor="end" font-weight="700" fill="#1c1f26">2</text>
+<text x="210" y="277" text-anchor="end" font-weight="700" fill="#1c1f26">3</text>
+<!-- přívody -->
+<line x1="113.4" y1="297" x2="113.4" y2="340" stroke="#1c1f26" stroke-width="4"/>
+<line x1="170" y1="297" x2="170" y2="340" stroke="#e8a317" stroke-width="4"/>
+<line x1="226.6" y1="297" x2="226.6" y2="340" stroke="#d62828" stroke-width="4"/>
+<text x="113.4" y="364" text-anchor="middle" fill="#1c1f26">GND</text>
+<text x="170" y="364" text-anchor="middle" fill="#1c1f26">výstup</text>
+<text x="226.6" y="364" text-anchor="middle" fill="#1c1f26">VCC</text>
+
+<!-- ===== Dělič napětí ===== -->
+<g fill="none" stroke="#1c1f26" stroke-width="2.5">
+  <!-- zdroj -->
+  <line x1="378" y1="175" x2="422" y2="175"/>
+  <line x1="390" y1="195" x2="410" y2="195" stroke-width="5"/>
+  <!-- vodiče -->
+  <polyline points="400,175 400,40 560,40 560,80"/>
+  <polyline points="560,150 560,230"/>
+  <polyline points="560,300 560,350 400,350 400,195"/>
+  <line x1="560" y1="190" x2="640" y2="190"/>
+  <!-- rezistory (ČSN EN 60617) -->
+  <rect x="549" y="80" width="22" height="70" fill="#ffffff"/>
+  <rect x="549" y="230" width="22" height="70" fill="#ffffff"/>
+</g>
+<circle cx="560" cy="190" r="4" fill="#1c1f26"/>
+<circle cx="640" cy="190" r="4" fill="#ffffff" stroke="#1c1f26" stroke-width="2.5"/>
+<text x="384" y="165" text-anchor="middle" fill="#1c1f26">+</text>
+<text x="370" y="191" text-anchor="end" fill="#1c1f26">V<tspan font-size="12" dy="4">in</tspan></text>
+<text x="535" y="121" text-anchor="end" fill="#1c1f26">R<tspan font-size="12" dy="4">1</tspan></text>
+<text x="535" y="271" text-anchor="end" fill="#1c1f26">R<tspan font-size="12" dy="4">2</tspan></text>
+<text x="640" y="178" text-anchor="middle" fill="#1c1f26">V<tspan font-size="12" dy="4">out</tspan></text>
+<text x="583" y="121" font-size="13" fill="#6b7280">vývody 3–2</text>
+<text x="583" y="271" font-size="13" fill="#6b7280">vývody 2–1</text>
+</svg>

@@ -88,7 +88,7 @@ Napětí na vstupu je tedy přibližně 3,53 V.
 ## Potenciometr
 Potenciometr je nastavitelný rezistor, který umožňuje plynule měnit odpor v obvodu. Má tři vývody – dva krajní pro pevný odpor a střední (jezdec), kterým nastavujeme hodnotu odporu mezi jedním krajem a jezdcem. Tím, že měníme odpor, měníme i napětí v obvodu (dělič napětí).
 
-![image](../img/02_Zaklady_C_potenciometr_2.png)
+<img width="720" alt="Potenciometr – vývody a zapojení jako dělič napětí" src="../img/02_Zaklady_C_potenciometr_2.svg" />
 
 *Zdroj obrázku: https://www.electronicshub.org/how-potentiometer-works/*
 
